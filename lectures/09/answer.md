@@ -4,12 +4,19 @@
 
 ## 使った環境
 
-- 使った環境：open-quri（手元のパソコン / Codespaces） / Quri（quri.omnicamp.us）
+- 使った環境：Quri（quri.omnicamp.us）
 - 使ったモデル（open-quri のとき。トレースの `[versions]` の `model=`）：
 
 ## 質問と判定
 
 <!-- 必要なだけ行を足します。 -->
+pnpm devでquriを何度も立ち上げたが、いずれの場合でも”AIの応答を生成できませんでした。しばらくしてからもう一度お試しください。”と返され、APIkeyの再発行、モデルの変更、Copilotによるエラーの修正を行ったが、うまくいかなかった。opneaiのanalyticsでは
+"400 - Invalid request
+原因: The request did not meet the endpoint's requirements.
+解決方法: Check the request's parameters, format, and size against the endpoint's API reference."
+とのエラーが出たが、どこを修正すればよいのかがわからなかった。
+後日latesubmissionで再挑戦したい。
+
 
 | # | 質問 | 判定（○・△・×） | 一言メモ |
 |---|---|---|---|
